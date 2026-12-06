@@ -1,0 +1,17 @@
+# Arquivos gerados ao rodar o programa (contêm chaves e mensagens)
+chave_publica.txt
+chave_privada.txt
+mensagem_criptografada.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDEs e sistema operacional
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
