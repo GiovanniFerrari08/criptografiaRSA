@@ -26,6 +26,14 @@ O menu oferece:
 2. **Decriptografar:** pede a chave privada e a mensagem criptografada no formato `[...]`.
 3. **Sair**
 
+Criptografando a mensagem "Olá, UNIP!" com chaves de 16 bits:
+
+![Gerando as chaves e criptografando](docs/img/criptografar.png)
+
+E voltando ao texto original com a chave privada:
+
+![Decriptografando com a chave privada](docs/img/decriptografar.png)
+
 O programa salva `chave_publica.txt`, `chave_privada.txt` e `mensagem_criptografada.txt` na pasta atual. Esses arquivos não vão para o Git.
 
 ## Aviso
